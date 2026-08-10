@@ -1,0 +1,7 @@
+order_id,date,product,quantity,unit_price
+1001,2026-01-05,Laptop,1,900
+1002,2026-01-08,Mouse,3,25
+1003,2026-02-02,Keyboard,2,50
+1004,2026-02-12,Laptop,1,900
+1005,2026-03-03,Mouse,5,25
+1006,2026-03-15,Monitor,2,250
