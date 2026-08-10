@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Generated reports
+*.xlsx
+
+# Environment
+.env
+.venv/
+venv/
